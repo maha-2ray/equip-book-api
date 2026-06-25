@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Equipment Booking System - Backend",
   "main": "dist/index.js",
+  "engines": {
+    "node": "20.x"
+  },
   "scripts": {
     "dev": "ts-node-dev --respawn src/index.ts",
     "build": "tsc",
